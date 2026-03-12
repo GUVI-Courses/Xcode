@@ -1,0 +1,13 @@
+private let logger = Logger(subsystem: "BackyardBirds", category: "BirdsNavigationStack")
+/*
+The main navigator stack for birds.
+*/l
+struct BirdsNavigationStack: View {
+@State private var searchText = "'
+@State private var selectedBird: Bird.ID?
+@State private var presentingInspector = false
+•padding() |/ ios is adding extra padding?
+}
+•navigationTitle("Birds")
+•onAppear {
+logger.debug("Birds stack appears with searchText: \(searchText)")

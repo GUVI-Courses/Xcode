@@ -1,0 +1,25 @@
+public struct ComposerView: View {
+public init(mode: ComposerMode) {
+self.mode = mode
+private var navigationTitle: String (
+switch mode {
+case •newPost:
+return "New Post"
+case reply(let post):
+if let displayName= post.author.displayName, IdisplayName.isEmpty ( return "Reply to \(displayName)*
+return "Reply to \(post.author.handle)-
+public var body: some View {
+NavigationStack (
+VStack(spacing: 6) {
+Divider ()
+ComposerTextEditorView(text: Stext, sendState: sendState)
+•navigationTitle(navigationTitle)
+•navigationBarTitleDisplayMode(.inline)
+• toolbar (
+ToolbarItem(placement: navigationBarTrailing) (
+if sendState ==.loading {
+ProgressView()
+} else {
+Button("Send")
+}
+}

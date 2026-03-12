@@ -1,0 +1,15 @@
+import XTest
+@testable import RuKa
+class MockReceiptStorageTests: XCTestCase {
+func printer ( message: Any) {...)
+var storage = MockReceiptStorage()
+override func setUpWithError() throws {•.• }
+override func tearDownWithError() throws {•••}
+func testInitMockReceipts) {••• }
+func testMockFirstRecordwithNilReceiptImages() {••• }
+func testMockRecordWithAtLeastEmptyReceiptImages() { ••• }
+func testSecondMockRecordwithOneReceiptImage) {•••}
+func testlastMockRecordWithFourReceiptImage() {••• }
+func testDeleteMockRecordwithNoReceipts) {••• }
+func testDeleteMockRecordwith4Receipts() {••• }
+}

@@ -1,0 +1,8 @@
+import UIKit
+QUIApplicationMain
+class AppDelegate: VIResponder, VIApplicationDelegate {
+var window: UIWindow?
+func application(_ application: VIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) → Bool {
+// Override point for customization after application launch.
+return
+}

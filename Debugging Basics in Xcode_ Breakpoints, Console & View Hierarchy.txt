@@ -1,0 +1,17 @@
+import VIKit
+class ViewController: VIViewController {
+func findSumOfEvens (n1: Int, n2: Int)
+//IF BOTH INPUTTED NUMBERS ARE EVEN, THEN ADD THEM
+if n1 % 2 == 0 && n2 % 2 == 0 {
+print("The sum of your even numbers is \(n1 + n2).")
+} else {
+print("Both of your numbers need to be even. Try again.
+override func viewDidLoad() {
+super.viewDidLoad()
+findSum0fEvens(n1: 2, n2: 4)
+findSum0fEvens(n1: 1,
+n2: 6]
+override func didReceiveMemoryWarning() {
+super.didReceiveMemoryWarning()
+}
+}

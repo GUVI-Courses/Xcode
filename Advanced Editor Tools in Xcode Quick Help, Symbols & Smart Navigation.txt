@@ -1,0 +1,22 @@
+import UIKit import QMobileUl
+/I/ Generated list form for Contact table.
+CIBDesignable
+class ContactListForm: ListFormTable {
+// Do not edit name or override tableName
+public override var tableName: String (
+return "Contact"
+
+// MARK: Events
+override func onLoad() {
+// Do any additional setup after loading the view.
+override func onwillAppearanimated: Bool) (
+// Called when the view is about to made visible.
+Default does nothing
+override func onDidAppear animated: Bool) {
+// Called when the view has been fully transitioned
+onto the screen. Default does nothing
+override func onwillDisappear
+animated: Bool) {
+/ Called when the view is dismissed,
+covered or
+otherwise hidden. Default s nothing

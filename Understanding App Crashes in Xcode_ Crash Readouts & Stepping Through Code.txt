@@ -1,0 +1,9 @@
+final class LocationsViewModel: ObservableObject {
+func start() {
+let weatherService = self.weatherService
+store.locationsPublisher
+• map { locations in locations map { location in LocationCellViewModel( location: location, weatherService: weatherService
+• eraseToAnyPublisher()
+• assign(to: &SlocationCellViewModels)
+}
+}

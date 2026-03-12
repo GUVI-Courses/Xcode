@@ -1,0 +1,15 @@
+inport Swiftul
+struct NotesView: View {
+observedobject var viceModel: NotesViewModel
+var body: some View {
+NavigationView (
+List(viexModel.noteVieaModels)  presentable in
+NoteView(presentable: presentable)
+-navipationTitle("Notes")
+Model. start()
+struct NotesView_Previews: PreviewProvider (
+static var previens: some View t
+NotesVient
+vieModel:init
+apiservice: APIPreviewClient()
+}
